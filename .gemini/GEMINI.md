@@ -19,6 +19,7 @@
   - Reserve solid dark borders and black fills sparingly (e.g., primary actions or focused inputs), letting spacing and subtle surface shading separate sections.
   - Prefer compact icon-only buttons (clean inline SVGs with `aria-label`/`title`) over text buttons for standard UI actions (send, stop, new, retry, nav, toggles).
   - Avoid heavy drop shadows; smooth animations are fine when they help illustrate a concept.
+  - **Single-step animations, not slideshows**: When building an interactive animation, animate one continuous concept/step smoothly in place (like moving vectors or live data flow) rather than a multi-slide slideshow where each slide swaps to a different GIF/scene.
 
 ## Projects
 - **matt-learning**:
