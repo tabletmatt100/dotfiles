@@ -17,6 +17,7 @@
 - **Use grays and whitespace, not heavy black borders everywhere**:
   - Modern Carta E-ink screens render 16 levels of grayscale cleanly—use soft gray fills (`#f4f4f4`, `#eaeaea`), muted gray metadata text (`#555`, `#666`), and subtle light-gray dividers (`#d4d4d4`, `#e0e0e0`) for hierarchy instead of boxing every element in thick `#000` borders.
   - Reserve solid dark borders and black fills sparingly (e.g., primary actions or focused inputs), letting spacing and subtle surface shading separate sections.
+  - Prefer compact icon-only buttons (clean inline SVGs with `aria-label`/`title`) over text buttons for standard UI actions (send, stop, new, retry, nav, toggles).
   - Avoid heavy drop shadows; smooth animations are fine when they help illustrate a concept.
 
 ## Projects
