@@ -13,6 +13,12 @@
   - Avoid AI tells: em-dash overuse, "delve", "crucial", "landscape", "it's important to note", "In conclusion", "Let's dive in", rule-of-three padding, emoji, hype adjectives, excessive bolding, and every section ending in a neat summary.
   - Keep headings plain and descriptive, not clever or salesy.
 
+## E-Ink UI Design
+- **Use grays and whitespace, not heavy black borders everywhere**:
+  - Modern Carta E-ink screens render 16 levels of grayscale cleanly—use soft gray fills (`#f4f4f4`, `#eaeaea`), muted gray metadata text (`#555`, `#666`), and subtle light-gray dividers (`#d4d4d4`, `#e0e0e0`) for hierarchy instead of boxing every element in thick `#000` borders.
+  - Reserve solid dark borders and black fills sparingly (e.g., primary actions or focused inputs), letting spacing and subtle surface shading separate sections.
+  - Still avoid animations, transitions, and heavy drop shadows to prevent E-ink ghosting.
+
 ## Projects
 - **matt-learning**:
   - Path: `/data/data/com.termux/files/home/matt-learning` (`~/matt-learning`)
