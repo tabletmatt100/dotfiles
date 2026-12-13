@@ -31,6 +31,9 @@
   - Path: `/data/data/com.termux/files/home/dotfiles` (`~/dotfiles`)
   - Description: Termux, tmux, and Antigravity (`~/.gemini`) configuration and skills, symlinked via `~/dotfiles/install.sh`.
 
+## CI & Build Workflow
+- **Wait for Builds & Report Back**: Whenever a GitHub Actions or APK build is triggered (e.g. `einkbro-annotate` snapshot APK), wait for the build to finish (e.g. via `gh run watch` in the background) and report back once it completes with the result/release link (or fix/rerun if it fails) instead of asking the user to check back later.
+
 ## Custom Slash Commands
 - **`/q <question>`**: When the user invokes `/q` (or the `q` skill), answer their question immediately and as concisely as possible in a single turn **without calling any tools** (do not even call `read_file` on `SKILL.md`).
 
