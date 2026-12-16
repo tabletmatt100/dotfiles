@@ -22,9 +22,13 @@
   - **Single-step animations, not slideshows**: When building an interactive animation, animate one continuous concept/step smoothly in place (like moving vectors or live data flow) rather than a multi-slide slideshow where each slide swaps to a different GIF/scene.
 
 ## Projects
-- **matt-learning**:
+- **ml-notes** ("notes" / "ml notes"):
+  - Path: `/data/data/com.termux/files/home/ml-notes` (`~/ml-notes`)
+  - Description: Keyboard- and stylus-first ML notetaking web app with AI popups, ink/OCR, and live voice (`https://tabletmatt100.github.io/ml-notes/`).
+  - **Naming rule**: When the user refers to "notes" or "ml notes", they mean `~/ml-notes` — NOT `~/matt-learning`.
+- **matt-learning** ("learning"):
   - Path: `/data/data/com.termux/files/home/matt-learning` (`~/matt-learning`)
-  - Description: Git repository for personal learning notes, experiments, code, and interactive E-ink explainer articles.
+  - Description: Git repository for personal interactive E-ink explainer articles and SRS flashcards ("learning").
   - Branch: `main` | Author: Matt M (`tabletmatt100@gmail.com`)
   - **Rule**: Whenever creating, editing, or auditing an article in `matt-learning`, read `~/matt-learning/GEMINI.md` and activate the `write-article` skill. Always update `index.html`, commit and push to `main`, and return the live GitHub Pages URL (`https://tabletmatt100.github.io/matt-learning/<filename>`).
 - **dotfiles**:
